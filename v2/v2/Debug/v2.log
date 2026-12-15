@@ -1,0 +1,4 @@
+﻿  Source.c
+E:\lolvro\faks\algoritmi\projekt\v1\v2\v2\Source.c(50,13): warning C4102: 'izbornik': unreferenced label
+E:\lolvro\faks\algoritmi\projekt\v1\v2\v2\Source.c(43,9): warning C4101: 'duljina': unreferenced local variable
+  v2.vcxproj -> E:\lolvro\faks\algoritmi\projekt\v1\v2\Debug\v2.exe
